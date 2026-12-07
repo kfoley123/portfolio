@@ -1,56 +1,94 @@
 .nav {
-    background-color: #f7f7f7;
-    border-top-left-radius: 10px;
-    border-top-right-radius: 10px;
+    align-self: stretch;
+    background-color: #1e1e2d;
+    border-right: 2px solid #c0c0c0;
+    box-sizing: border-box;
+    color: #b7ee36;
+    min-width: 0;
+    padding: 24px 16px;
     position: sticky;
     top: 0;
+    height: 100vh;
+}
+
+.navHeading {
+    color: #b7ee36;
+    font-family: "Courier New", monospace;
+    font-size: 18px;
+    margin: 0 0 24px;
 }
 
 .navList {
     display: flex;
-    justify-content: space-between;
-    margin: auto;
-    padding: 10px 150px;
+    flex-direction: column;
+    gap: 12px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
 .navList > li {
-    border-radius: 9px;
-    list-style: none;
-    padding: 10px;
+    border: 2px outset #777787;
 }
 
-.navList > li:hover {
-    background-color: #e7e3e3;
+.navList > li:hover,
+.navList > li:focus-within {
+    border-color: #d6d6e0;
 }
 
 .navList > li > a {
-    color: #636363;
-    font-family: "Anek Latin", sans-serif;
-    font-size: 40px;
+    color: #c0c0c0;
+    display: block;
+    font-family: "Courier New", monospace;
+    font-size: 15px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+    padding: 14px 10px;
     text-decoration: none;
 }
 
-.clicked {
-    background-color: #e7e3e3;
+.navList > li > a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: -4px;
 }
 
-@media (max-width: 900px) {
+.navList > li.clicked {
+    background-color: #b7ee36;
+    border-color: #f3ffd5;
+}
+
+.navList > li.clicked > a {
+    color: #171717;
+}
+
+@media (max-width: 760px) {
+    .nav {
+        border-bottom: 2px solid #c0c0c0;
+        border-right: 0;
+        height: auto;
+        padding: 12px;
+        top: 0;
+        z-index: 1;
+    }
+
+    .navHeading {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
     .navList {
-        padding: 10px 40px;
+        flex-direction: row;
+        gap: 8px;
+        overflow-x: auto;
+        padding-bottom: 4px;
+    }
+
+    .navList > li {
+        flex: 0 0 auto;
     }
 
     .navList > li > a {
-        text-size-adjust: auto;
-    }
-}
-
-@media (max-width: 650px) {
-    .navList {
-        padding: 10px 30px;
-    }
-
-    .navList > li > a {
-        text-size-adjust: auto;
-        font-size: 30px;
+        font-size: 12px;
+        padding: 10px 8px;
     }
 }

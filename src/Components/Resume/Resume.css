@@ -1,0 +1,234 @@
+.resumeSection {
+    background: #101020;
+    padding: 32px clamp(16px, 3vw, 40px);
+}
+
+.resumeWindow {
+    border: 1px solid #c0ccda;
+    margin: 0 auto;
+    max-width: 1000px;
+}
+
+.resumeTitlebar {
+    align-items: center;
+    background: #c0ccda;
+    border-bottom: 1px solid #c0ccda;
+    color: #171923;
+    display: flex;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: 700;
+    justify-content: space-between;
+    min-height: 32px;
+    padding: 4px 8px;
+}
+
+.resumeWindowControls {
+    display: flex;
+    gap: 4px;
+}
+
+.resumeWindowControls > span {
+    align-items: center;
+    background: #c0ccda;
+    border: 2px outset #fff;
+    display: inline-flex;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    height: 20px;
+    justify-content: center;
+    line-height: 1;
+    width: 22px;
+}
+
+.resumeContent {
+    padding: 22px clamp(14px, 2.5vw, 24px) 28px;
+}
+
+.resumeDownload {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 36px;
+}
+
+.resumeDownload > a {
+    background: #c0ccda;
+    border: 2px outset #eef3f8;
+    color: #171923;
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 12px 18px;
+    text-decoration: none;
+}
+
+.resumeDownload > a:hover,
+.resumeDownload > a:focus-visible {
+    background: #b7ee36;
+    outline: 2px solid #b7ee36;
+    outline-offset: 2px;
+}
+
+.resumeDownload > a:active {
+    border-style: inset;
+}
+
+.resumeBlock + .resumeBlock {
+    margin-top: 40px;
+}
+
+.resumeBlockTitle {
+    border-bottom: 1px solid #454557;
+    color: #b7ee36;
+    font-family: "Courier New", monospace;
+    font-size: 18px;
+    margin: 0 0 20px;
+    padding-bottom: 10px;
+}
+
+.experienceList,
+.educationList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.experienceEntry + .experienceEntry {
+    border-top: 1px solid #303044;
+    margin-top: 24px;
+    padding-top: 24px;
+}
+
+.experienceHeading {
+    align-items: flex-start;
+    display: flex;
+    gap: 16px;
+    justify-content: space-between;
+}
+
+.experienceHeading h3,
+.educationEntry h3 {
+    color: #e4e4eb;
+    font-family: "Courier New", monospace;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.experienceLocation {
+    color: #aeb2c1;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    margin: 3px 0 0;
+}
+
+.experienceDates,
+.educationDates {
+    color: #e9c866;
+    flex: 0 0 auto;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    text-align: right;
+}
+
+.resumeBullets {
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0 0 0 18px;
+}
+
+.resumeBullets > li {
+    color: #c0c0c9;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 5px 0;
+    overflow-wrap: anywhere;
+    position: relative;
+}
+
+.resumeBullets > li::before {
+    color: #b7ee36;
+    content: ">";
+    left: -16px;
+    position: absolute;
+}
+
+.resumeMore {
+    margin: 8px 0 0 18px;
+}
+
+.resumeMore > summary {
+    color: #b7ee36;
+    cursor: pointer;
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    font-weight: 700;
+    list-style: none;
+    width: fit-content;
+}
+
+.resumeMore > summary::-webkit-details-marker {
+    display: none;
+}
+
+.resumeMore > summary::before {
+    content: "+ ";
+}
+
+.resumeMore[open] > summary::before {
+    content: "- ";
+}
+
+.resumeSeeLess,
+.resumeMore[open] .resumeSeeMore {
+    display: none;
+}
+
+.resumeMore[open] .resumeSeeLess {
+    display: inline;
+}
+
+.resumeMore > .resumeBullets {
+    margin-top: 8px;
+}
+
+.educationList {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+}
+
+.educationEntry {
+    background: #1e1e2d;
+    border: 1px solid #454557;
+    padding: 16px;
+}
+
+.educationEntry h3 {
+    margin-top: 12px;
+}
+
+.educationEntry > p {
+    color: #c0c0c9;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 8px 0 0;
+}
+
+.educationEntry > .educationDetail {
+    color: #e9c866;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .experienceHeading {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .experienceDates {
+        text-align: left;
+    }
+}

@@ -3,55 +3,69 @@ import "./Footer.css";
 import emailIcon from "../../Images/emailIcon.png";
 
 export default function Footer() {
-    let year = new Date().getFullYear();
+    const year = new Date().getFullYear();
+
     return (
-        <footer>
-            <section id="contact">
-                <ul className="icons">
-                    <li>
-                        <a
-                            aria-label="GitHub"
-                            href="https://github.com/kfoley123"
-                            className="socialIcon fa-github alt"
-                        >
-                            <i className="devicon-github-original"></i>
-                        </a>
-                    </li>
-                    <li>
-                        <a
-                            aria-label="LinkedIn"
-                            href="https://www.linkedin.com/in/kortney-foley/"
-                            className="socialIcon"
-                        >
-                            <i className="devicon-linkedin-plain"></i>
-                        </a>
-                    </li>
-                    <li>
-                        <a
-                            href="mailto:kortney_foley@hotmail.com"
-                            className="socialIcon"
-                        >
-                            <img
-                                className="linksIcon"
-                                src={emailIcon}
-                                width="100"
-                                height="100"
-                                alt="white email icon"
-                            />
-                        </a>
-                    </li>
-                </ul>
+        <footer className="contactFooter">
+            <section id="contact" className="contactSection" aria-labelledby="contactTitle">
+                <header className="contactTitlebar">
+                    <span>CONTACT.MSG</span>
+                    <span className="contactWindowControls" aria-hidden="true">
+                        <span>_</span>
+                        <span>□</span>
+                        <span>×</span>
+                    </span>
+                </header>
+
+                <div className="contactContent">
+                    <h2 id="contactTitle">COMM_LINK.PROTO</h2>
+                    <p className="contactPrompt">
+                        Establish a connection using one of the links below.
+                    </p>
+
+                    <p className="contactThankYou">
+                        Wow! You made it to the bottom! Thanks so much for taking the time to peruse my portfolio site. If you have any questions or follow-up feel free to reach out.
+                    </p>
+
+                    <ul className="contactCards">
+                        <li>
+                            <a
+                                className="contactCard"
+                                href="https://www.linkedin.com/in/kortney-foley/"
+                            >
+                                <i className="devicon-linkedin-plain" aria-hidden="true"></i>
+                                <strong>LinkedIn</strong>
+                                <span>Professional profile</span>
+                                <span className="contactAction">CONNECT &gt;</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                className="contactCard"
+                                href="https://github.com/kfoley123"
+                            >
+                                <i className="devicon-github-original" aria-hidden="true"></i>
+                                <strong>GitHub</strong>
+                                <span>github.com/kfoley123</span>
+                                <span className="contactAction">CONNECT &gt;</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                className="contactCard"
+                                href="mailto:kortney_foley@hotmail.com"
+                            >
+                                <img src={emailIcon} alt="" aria-hidden="true" />
+                                <strong>Email</strong>
+                                <span>kortney_foley@hotmail.com</span>
+                                <span className="contactAction">SEND MESSAGE &gt;</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
             </section>
 
-            <section className="linksText">
-                <h2>Thank you for your time!</h2>
-                <span>
-                    Wow! You made it to the bottom! Thanks so much for taking
-                    the time to peruse my portfolio site. If you have any
-                    questions or follow-up feel free to reach out.
-                </span>
-                <p>Copyright ⓒ {year} Kortney Foley</p>
-            </section>
+            <p className="contactCopyright">Copyright © {year} Kortney Foley</p>
         </footer>
     );
 }

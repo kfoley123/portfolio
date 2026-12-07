@@ -4,24 +4,28 @@ import Scrollspy from "react-scrollspy";
 
 export default function Nav() {
     return (
-        <nav className="nav">
+        <nav className="nav" aria-label="Portfolio sections">
+            <h2 className="navHeading">[ NAVIGATION ]</h2>
             <Scrollspy
                 offset={-100}
                 className="navList"
-                items={["intro", "projects", "skills", "contact"]}
+                items={["intro", "projects", "skills", "resume", "contact"]}
                 currentClassName="clicked"
             >
                 <li>
-                    <a href="#intro">Introduction</a>
+                    <a href="#intro">ABOUT_ME.TXT</a>
                 </li>
                 <li>
-                    <a href="#projects">Projects</a>
+                    <a href="#projects">PROJECTS/</a>
                 </li>
                 <li>
-                    <a href="#skills">Skills</a>
+                    <a href="#skills">SKILLS.DAT</a>
                 </li>
                 <li>
-                    <a href="#contact">Contact</a>
+                    <a href="#resume">RESUME.DOC</a>
+                </li>
+                <li>
+                    <a href="#contact">CONTACT.MSG</a>
                 </li>
             </Scrollspy>
         </nav>

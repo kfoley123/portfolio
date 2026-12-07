@@ -1,100 +1,102 @@
 .skillsSection {
-    border-top: solid 1px #e2e0e0;
-    min-height: 1350px;
+    background: #101020;
+    padding: 32px clamp(16px, 3vw, 40px);
+}
+
+.skillsWindow {
+    border: 1px solid #c0ccda;
+    margin: 0 auto;
+    max-width: 1000px;
+}
+
+.skillsTitlebar {
+    align-items: center;
+    background: #c0ccda;
+    border-bottom: 1px solid #c0ccda;
+    color: #171923;
     display: flex;
-    flex-direction: column;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: 700;
     justify-content: space-between;
-    padding-bottom: 30px;
+    min-height: 32px;
+    padding: 4px 8px;
 }
 
-.skillsHeader {
-    text-align: center;
-}
-
-.skills {
+.skillsWindowControls {
     display: flex;
+    gap: 4px;
+}
+
+.skillsWindowControls > span {
+    align-items: center;
+    background: #c0ccda;
+    border: 2px outset #fff;
+    display: inline-flex;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    height: 20px;
     justify-content: center;
-    padding-right: 40px;
-}
-
-.skills > li {
-    display: flex;
-    flex-direction: column;
-    height: 200px;
-    list-style: none;
-    width: 200px;
-}
-
-.skillsBoxStyleA {
-    background-color: #8de4d0;
-}
-
-.skillsBoxStyleB {
-    background-color: #8dcde4;
-}
-
-.skillsBoxStyleC {
-    background-color: #8da1e4;
-}
-.skillsBoxStyleD {
-    background-color: #a58de4;
-}
-.skillsBoxStyleE {
-    background-color: #e48dcd;
-}
-
-.skillsBoxStyleF {
-    background-color: #f29f5f;
-}
-
-.skillsBoxStyleG {
-    background-color: #edc170;
-}
-
-.skillsBoxStyleH {
-    background-color: #ed5d5d;
+    line-height: 1;
+    width: 22px;
 }
 
 .skillsContent {
-    align-self: center;
-    margin: 0 10%;
-    text-align: left;
-    max-width: 800px;
+    padding: 24px clamp(14px, 2.5vw, 24px) 28px;
 }
 
-.skillsContent > p {
-    font-size: 22px;
+.skillsTitle {
+    color: #b7ee36;
+    font-family: "Courier New", monospace;
+    font-size: clamp(22px, 3vw, 30px);
+    margin: 0 0 24px;
 }
 
-.skills > li > strong {
-    color: white;
-    font-family: "Anek Latin", sans-serif;
-    text-align: center;
+.skillsGrid {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
 }
 
-i {
-    color: white;
-    font-size: 100px;
-    margin: 50px 50px 0 50px;
-    padding-bottom: 5px;
+.skillGroup {
+    background: #1e1e2d;
+    border: 1px solid #454557;
+    padding: 16px;
 }
 
-@media (max-width: 720px) {
-    .skills > li {
-        height: 100px;
-        width: 100px;
+.skillGroup > h3 {
+    border-bottom: 1px solid #454557;
+    color: #e4e4eb;
+    font-family: "Courier New", monospace;
+    font-size: 16px;
+    line-height: 1.4;
+    margin: 0 0 12px;
+    padding-bottom: 10px;
+}
+
+.skillGroup > ul {
+    columns: 2;
+    list-style: disc;
+    margin: 0;
+    padding-left: 18px;
+}
+
+.skillGroup > ul > li {
+    break-inside: avoid;
+    color: #c0c0c9;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    line-height: 1.55;
+    margin: 4px 0;
+    overflow-wrap: anywhere;
+}
+
+.skillGroup > ul > li::marker {
+    color: #b7ee36;
+}
+
+@media (max-width: 600px) {
+    .skillGroup > ul {
+        columns: 1;
     }
-    i {
-        font-size: 50px;
-        margin: 25px 25px 0 25px;
-    }
-}
-
-.horizontalRuleB {
-    background: linear-gradient(to right, #8de4d0, #8dcde4, #a58de4, #e48d8d);
-    border: none;
-    height: 3px;
-    margin-bottom: 30px;
-
-    width: 200px;
 }
