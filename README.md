@@ -1,45 +1,43 @@
-# _Kortney Foley's Portfolio_
+# Kortney Foley Portfolio
 
-A portfolio site for Kortney Foley
+A React portfolio for Kortney Foley, featuring a retro desktop-inspired interface.
 
----
+## Sections
 
-## Authors
+- About
+- Projects
+- Technical Skills
+- Resume, including a downloadable PDF
+- Contact
 
-Kortney Foley
+The resume PDF is served from `public/resume.pdf`.
 
----
+## Technology
 
-## Technologies Used
+- React 18
+- Create React App (`react-scripts`)
+- JavaScript and CSS
+- `react-scrollspy` for the active sidebar section
 
--   HTML
--   JavaScript
--   CSS
--   React
--   [Scrollspy](https://www.npmjs.com/package/react-scrollspy)
+## Run locally
 
----
+Use Node.js 22.
 
-## Description
+```sh
+npm install
+npm start
+```
 
-I designed this app to be a showcase of my projects and skills as a Full-Stack developer. Icons in the projects section link to a selection of other applications I've created. The page also covers skills I've developed and has contact info at the bottom.
+The development server runs at `http://localhost:3000`.
 
----
+## Tests
 
-## Netlify Link
+```sh
+npm test -- --watchAll=false
+```
 
-https://www.kortney.site
+## Production build
 
----
-
-## Getting Started
-
--   npm install
--   npm run start
--   viewed on localhost:3000
-
----
-
-## License
-
-Copyright (c) _2023_ _Kortney Foley_
+```sh
+npm run build
+```

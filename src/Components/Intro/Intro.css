@@ -1,36 +1,108 @@
 .mainSection {
-    min-height: 400px;
-    padding: 93px 120px 56px 120px;
+    padding: 56px 8%;
 }
 
-.spotlight {
+.aboutWindow {
+    background: #101020;
+    border: 2px solid #c0ccda;
+    margin: 0 auto;
+    max-width: 1000px;
+}
+
+.aboutWindowTitlebar {
     align-items: center;
+    background: #c0ccda;
+    color: #171923;
     display: flex;
+    font-family: "Courier New", monospace;
+    font-size: 16px;
+    font-weight: 700;
     justify-content: space-between;
+    min-height: 34px;
+    padding: 4px 6px 4px 10px;
+}
+
+.aboutWindowControls {
+    display: flex;
+    gap: 4px;
+}
+
+.aboutWindowControls > span {
+    align-items: center;
+    background: #c0c0c0;
+    border: 2px outset #f2f2f2;
+    color: #111;
+    display: inline-flex;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    height: 20px;
+    justify-content: center;
+    line-height: 1;
+    width: 22px;
+}
+
+.aboutWindowBody {
+    align-items: center;
+    background: #101020;
+    border: 1px solid #454557;
+    display: flex;
+    gap: 48px;
+    justify-content: space-between;
+    margin: 8px;
+    padding: 32px;
+}
+
+.aboutContent {
+    max-width: 620px;
+}
+
+.aboutContent > h2 {
+    color: #b7ee36;
+    font-family: Arial, sans-serif;
+    font-size: clamp(30px, 4vw, 46px);
+    margin: 0;
 }
 
 .hRule {
-    background: linear-gradient(to right, #8968ac, #fcc5f9);
+    background: #b7ee36;
     border: none;
-    height: 3px;
+    height: 2px;
+    margin: 16px 0;
 }
 
-.content {
-    display: flex;
-    flex-direction: column;
-    width: 512px;
+.aboutContent > p {
+    color: #d3d4df;
+    font-family: Arial, sans-serif;
+    font-size: clamp(16px, 1.45vw, 19px);
+    line-height: 1.6;
+    margin: 0 0 14px;
 }
 
-.content > p {
-    font-size: xx-large;
+.aboutContent > p:last-child {
+    margin-bottom: 0;
 }
 
-.image {
-    border: 1px solid #e7e1e1;
-    border-radius: 50%;
-    height: 300px;
-    margin-top: 10px;
-    object-fit: cover;
-    width: 300px;
-   
+.aboutImage {
+    border: 3px ridge #c0c0c0;
+    flex: 0 0 auto;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    width: 230px;
+}
+
+@media (max-width: 700px) {
+    .mainSection {
+        padding: 36px 5%;
+    }
+
+    .aboutWindowBody {
+        flex-direction: column-reverse;
+        gap: 24px;
+        padding: 24px 18px;
+    }
+
+    .aboutImage {
+        width: 180px;
+    }
 }

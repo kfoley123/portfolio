@@ -1,58 +1,143 @@
-footer {
-    color: white;
-    display: flex;
-    font-size: large;
-    flex-direction: column;
-    margin: auto;
-    text-align: center;
-    max-width: 500px;
+.contactFooter {
+    background: #101020;
+    border-top: 1px solid #454557;
+    box-sizing: border-box;
+    color: #d3d4df;
+    font-family: "Courier New", monospace;
+    font-size: 15px;
+    margin: 0;
+    max-width: none;
+    padding: 32px clamp(16px, 3vw, 40px) 18px;
+    text-align: left;
 }
 
-.icons {
-    display: flex;
+.contactSection {
+    margin: 0 auto;
+    max-width: 1000px;
+}
+
+.contactTitlebar {
     align-items: center;
-    justify-content: center;
-    list-style: none;
-    padding: 0;
-    height: 100px;
+    background: #c0ccda;
+    border: 2px outset #f2f2f2;
+    color: #171923;
+    display: flex;
+    font-size: 14px;
+    font-weight: 700;
+    justify-content: space-between;
+    min-height: 32px;
+    padding: 4px 8px 4px 14px;
 }
 
-.icons>li>a {
+.contactWindowControls {
+    display: flex;
+    gap: 4px;
+}
+
+.contactWindowControls > span {
+    align-items: center;
+    background: #c0ccda;
+    border: 2px outset #fff;
+    display: inline-flex;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    height: 20px;
+    justify-content: center;
+    line-height: 1;
+    width: 22px;
+}
+
+.contactContent {
+    padding: 28px 4px 8px;
+}
+
+.contactContent > h2 {
+    color: #b7ee36;
+    font-family: "Courier New", monospace;
+    font-size: clamp(26px, 4vw, 38px);
+    margin: 0 0 4px;
+}
+
+.contactPrompt {
+    color: #aeb2c1;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    margin: 0 0 24px;
+    text-transform: uppercase;
+}
+
+.contactThankYou {
+    background: #303044;
+    border-left: 4px solid #b7ee36;
+    color: #e4e4eb;
+    line-height: 1.7;
+    margin: 0 0 24px;
+    padding: 18px 20px;
+}
+
+.contactCards {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.contactCard {
+    align-items: flex-start;
+    background: #1e1e2d;
+    border: 1px solid #777787;
+    box-sizing: border-box;
+    color: #d3d4df;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 100%;
+    min-height: 190px;
+    padding: 18px;
     text-decoration: none;
 }
 
-.socialIcon>i {
-    font-size: 70px;
-    color: white;
-    margin: 20px;
-    border: 1px solid white;
-    border-radius: 100%;
-    padding: 15px;
+.contactCard:hover,
+.contactCard:focus-visible {
+    border-color: #b7ee36;
+    outline: 1px solid #b7ee36;
+    outline-offset: 2px;
 }
 
-.socialIcon>i:hover {
-    border: 3px solid white;
+.contactCard > i {
+    color: #b7ee36;
+    font-size: 34px;
 }
 
-.linksIcon {
-    border: 1px solid white;
-    border-radius: 100%;
-    margin: 15px;
-    position: relative;
-    top: 1px;
+.contactCard > img {
+    height: 34px;
+    object-fit: contain;
+    width: 34px;
 }
 
-.linksIcon:hover {
-    border: 3px solid white;
+.contactCard > strong {
+    color: #b7ee36;
+    font-size: 17px;
 }
 
-.linksText>span {
-    font-size: x-large;
-    font-weight: 300;
+.contactCard > span {
+    font-size: 13px;
+    overflow-wrap: anywhere;
 }
 
-.linksText>p {
-    font-size: small;
-    margin-top: 30px;
-    padding-bottom: 100px;
+.contactCard > .contactAction {
+    color: #c0ccda;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: auto;
+}
+
+.contactCopyright {
+    color: #aeb2c1;
+    font-size: 12px;
+    margin: 24px auto 0;
+    max-width: 1000px;
+    text-align: center;
 }
