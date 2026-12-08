@@ -1,6 +1,5 @@
 import React from "react";
 import "./Footer.css";
-import emailIcon from "../../Images/emailIcon.png";
 
 export default function Footer() {
     const year = new Date().getFullYear();
@@ -55,7 +54,10 @@ export default function Footer() {
                                 className="contactCard"
                                 href="mailto:kortney_foley@hotmail.com"
                             >
-                                <img src={emailIcon} alt="" aria-hidden="true" />
+                                <span
+                                    className="emailIcon"
+                                    aria-hidden="true"
+                                ></span>
                                 <strong>Email</strong>
                                 <span>kortney_foley@hotmail.com</span>
                                 <span className="contactAction">SEND MESSAGE &gt;</span>
