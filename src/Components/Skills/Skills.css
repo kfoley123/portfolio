@@ -75,7 +75,6 @@
 }
 
 .skillGroup > ul {
-    columns: 2;
     list-style: disc;
     margin: 0;
     padding-left: 18px;
@@ -88,15 +87,11 @@
     font-size: 13px;
     line-height: 1.55;
     margin: 4px 0;
-    overflow-wrap: anywhere;
+    overflow-wrap: normal;
+    word-break: normal;
+    white-space: normal;
 }
 
 .skillGroup > ul > li::marker {
     color: #b7ee36;
-}
-
-@media (max-width: 600px) {
-    .skillGroup > ul {
-        columns: 1;
-    }
 }
